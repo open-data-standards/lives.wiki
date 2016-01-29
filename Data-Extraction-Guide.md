@@ -30,6 +30,10 @@ Prerequisites
 * Runs on Windows, Mac, or Linux
 * Kettle requires the Sun Java Runtime Environment (JRE) version 1.5 (also called 5.0 in some naming schemes) or newer. You can obtain a JRE for free from [http://java.sun.com](http://www.oracle.com/technetwork/java/index.html)
 
+|**Windows**|**Mac**|
+|:--------- |:----- |
+|![](https://github.com/open-data-standards/lives/blob/gh-pages/wiki_files/download_win_k.png)|![](https://github.com/open-data-standards/lives/blob/gh-pages/wiki_files/download_mac_k.png)|
+
 Download the latest version from [http://community.pentaho.com/projects/data-integration](http://community.pentaho.com/projects/data-integration). Note that the download will start automatically and it is not necessary to click on anything on the page that you are redirected to. Once it has completed downloading, go to your Downloads folder and extract the application from the zip file. The data-integration folder can then be moved into any directory on your computer (see images below).
 
 More information on installing Kettle can be found at [http://wiki.pentaho.com/display/EAI/01.+Installing+Kettle](http://wiki.pentaho.com/display/EAI/01.+Installing+Kettle).
@@ -37,17 +41,29 @@ More information on installing Kettle can be found at [http://wiki.pentaho.com/d
 #####Launching Kettle
 Open the data-integration folder and depending on your operating system click on either the Spoon.bat file in Windows or Data Integration.app file on Mac. For Linux execute spoon.sh on Unix-like operating systems. More detailed documentation on [launching Kettle here](http://wiki.pentaho.com/display/EAI/02.+Spoon+Introduction).
 
+|**Windows**|**Mac**|
+|:--------- |:----- |
+|![](https://github.com/open-data-standards/lives/blob/gh-pages/wiki_files/launch_win_k.png)|![](https://github.com/open-data-standards/lives/blob/gh-pages/wiki_files/launch_mac_k.png)|
+
 #####Configuring data extraction
 Once Kettle opens, you will be able to create a new transformation by selecting File > New > Transformation. You will then be able to connect to your data source by expanding the Input tab under the Design Window. You will want to use the [Table Input](http://wiki.pentaho.com/display/EAI/Table+Input) if you are reading from a database. Other options for Inputs include [Microsoft Access Input](http://wiki.pentaho.com/display/EAI/Access+Input) and [Excel Input](http://wiki.pentaho.com/display/EAI/Excel+Input+%28XLS%2C+XLSX%29+including+OpenOffice+Workbooks+%28ODS%29). All Kettle input types are [listed here](http://wiki.pentaho.com/display/EAI/Pentaho+Data+Integration+Steps) (only those labeled with ‘Input’ as the category).
+
+![](https://github.com/open-data-standards/lives/blob/gh-pages/wiki_files/new_transform_k.png)
 
 #####Saving data to a file
 Expand the Output tab under the Design Window and drag a CSV onto the main window and click on it.
 
-First, you will need to change the extension to CSV and provide a name for the Filename
+First, you will need to change the extension to CSV and provide a name for the Filename 
 
-Then click on the Content tab and change the Separator to a comma.
+![](https://github.com/open-data-standards/lives/blob/gh-pages/wiki_files/csv_output_1_k.png)
 
-The final step is to go to the Fields tab and click on the Get Fields button for it populate all of your data fields. You can right-click on any of the fields to remove any that you do not wish to send to Socrata. (An alternate way to choose and rename fields is to add a Select Values transformer before the creating the CSV file)
+Then click on the Content tab and change the Separator to a comma. 
+
+![](https://github.com/open-data-standards/lives/blob/gh-pages/wiki_files/csv_output_2_k.png)
+
+The final step is to go to the Fields tab and click on the **Get Fields** button for it populate all of your data fields. You can right-click on any of the fields to remove any that you do not wish to send to Socrata. (An alternate way to choose and rename fields is to add a **Select Values** transformer before the creating the CSV file) 
+
+![](https://github.com/open-data-standards/lives/blob/gh-pages/wiki_files/csv_output_3_k.png)
 
 ####Option 3: Safe FME
 FME (Desktop version) is another ETL tool similar to Pentaho that will enable extracting and transforming data from an even greater number of source systems and file formats. However it does a require purchasing a license after 30 day trial period has expired ([FME desktop pricing](https://www.safe.com/fme/pricing/)).
@@ -58,11 +74,23 @@ You can get a free 30-day trial license at [http://www.safe.com/solutions/for-ap
 #####Launching FME
 FME will be found under programs/applications. Launch it by double-clicking on FME Workbench. 
 
+|**Windows**|**Mac**|
+|:--------- |:----- |
+|![](https://github.com/open-data-standards/lives/blob/gh-pages/wiki_files/launch_win_fme.png)|![](https://github.com/open-data-standards/lives/blob/gh-pages/wiki_files/launch_mac_fme.png)|
+
 #####Configuring data extraction and export to file
 Once FME Workbench opens, you will be able to create a new transformation by selecting **File > New > Workspace**. Choose the default **Generate workspace** option to get started.
 
+![](https://github.com/open-data-standards/lives/blob/gh-pages/wiki_files/new_fme.png)
+
 First you will select a **Reader** that can access your raw data. FME supports hundreds of data sources, [http://www.safe.com/fme/format-search](http://www.safe.com/fme/format-search).
+
+![](https://github.com/open-data-standards/lives/blob/gh-pages/wiki_files/reader_fme.png)
 
 Next you will select **CSV** for your **Writer** format and then click on **OK** button.
 
+![](https://github.com/open-data-standards/lives/blob/gh-pages/wiki_files/writer_fme.png)
+
 FME will then add the **Reader** and **Writer** to the workflow where you are able to add **Transformers** in case there are any changes you need to make to the data before sending Socrata your CSV file. Once you are ready to run the workflow, just click on the green Play button.
+
+![](https://github.com/open-data-standards/lives/blob/gh-pages/wiki_files/run_fme.png)
