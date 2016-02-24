@@ -49,7 +49,7 @@ Along with your data file, the following metadata must be provided. It should be
 |business_postal_code|string|No|Zip code or other postal code.|
 |business_latitude|number|No|Latitude of the business. This field must be a valid WGS 84 latitude. <br />Example: 37.7859547|
 |business_longitude|number|No|Longitude of the business. This field must be a valid WGS 84 longitude. <br />Example: -122.4024658|
-|business_location|Location|No|If you wish to have geospatial API capabilities or wish to geocode addresses you should include this [Location datatype](http://dev.socrata.com/docs/datatypes/location.html) column. <br />Examples: <br />(37.7859547, -122.4024658) <br />600 Fourth Ave, <br />Seattle, WA 98104|
+|business_location|Point or Location|No|If you wish to have geospatial API capabilities, include this as a [Point datatype](https://dev.socrata.com/docs/datatypes/point.html) column.<br />Example: POINT(-122.4024658 37.7859547)<br /><br />If you wish to have geospatial API capabilities and you need to geocode addresses you should include this as a [Location datatype](http://dev.socrata.com/docs/datatypes/location.html) column. <br />Examples: <br />(37.7859547, -122.4024658) <br />600 Fourth Ave, <br />Seattle, WA 98104|
 |business_phone_number|string|No|Phone number for a business including country specific dialing information. <br />Example: +14159083801|
 |inspection_id|string|Yes|A unique identifier for a given inspection|
 |inspection_date|date|Yes|Date of the inspection in YYYY-MM-DD format. <br />Example: 2015-08-22|
